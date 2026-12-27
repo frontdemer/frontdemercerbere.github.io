@@ -36,6 +36,7 @@
   "url": "https://visiblenatu.re/",
   "image": "https://visiblenatu.re/hero.jpg",
   "email": "cerbere@waagmeester.net",
+  "sameAs": ["https://www.instagram.com/frontdemercerbere/"],
   "address": {
     "@type": "PostalAddress",
     "addressLocality": "Cerbère",
@@ -536,6 +537,24 @@ img { max-width: 100%; display: block; }
 }
 .contact-email:hover { color: var(--green-dark); border-color: var(--green-dark); background: var(--sand); }
 
+.contact-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 0 0.8rem; }
+
+/* Floating WhatsApp button; sits above the admin key in the same corner */
+.wa-float {
+  position: fixed;
+  right: 1.2rem;
+  bottom: 4.5rem;
+  z-index: 900;
+  background: #25D366;
+  color: var(--text);
+  font-weight: 700;
+  padding: 0.75rem 1.2rem;
+  border-radius: 50px;
+  box-shadow: var(--shadow-lg);
+  transition: var(--t);
+}
+.wa-float:hover { transform: translateY(-2px); }
+
 /* ======= FOOTER ======= */
 footer {
   background: var(--green-dark);
@@ -570,6 +589,7 @@ footer {
   .form-card { padding: 1.5rem; }
   .pricing-cards { grid-template-columns: 1fr; }
   .hero-cta { flex-direction: column; align-items: center; }
+  footer { padding-bottom: 8.5rem; }
 }
 </style>
 </head>
@@ -822,7 +842,11 @@ footer {
     <p class="eyebrow">Vragen?</p>
     <h2 class="section-title">Neem contact op</h2>
     <p class="section-text">We helpen u graag met vragen over het huis, de omgeving of de beschikbaarheid.</p>
-    <a href="mailto:cerbere@waagmeester.net" class="contact-email">✉ cerbere@waagmeester.net</a>
+    <div class="contact-links">
+      <a href="mailto:cerbere@waagmeester.net" class="contact-email">✉ cerbere@waagmeester.net</a>
+      <a href="https://wa.me/message/QNJ27UOBTD6ZH1" class="contact-email" target="_blank" rel="noopener">💬 WhatsApp</a>
+      <a href="https://www.instagram.com/frontdemercerbere/" class="contact-email" target="_blank" rel="noopener">📷 Instagram</a>
+    </div>
   </div>
 </section>
 
@@ -998,7 +1022,11 @@ footer {
     <p class="eyebrow">Questions ?</p>
     <h2 class="section-title">Contactez-nous</h2>
     <p class="section-text">Nous sommes heureux de répondre à toutes vos questions concernant la maison, la région ou la disponibilité.</p>
-    <a href="mailto:cerbere@waagmeester.net" class="contact-email">✉ cerbere@waagmeester.net</a>
+    <div class="contact-links">
+      <a href="mailto:cerbere@waagmeester.net" class="contact-email">✉ cerbere@waagmeester.net</a>
+      <a href="https://wa.me/message/QNJ27UOBTD6ZH1" class="contact-email" target="_blank" rel="noopener">💬 WhatsApp</a>
+      <a href="https://www.instagram.com/frontdemercerbere/" class="contact-email" target="_blank" rel="noopener">📷 Instagram</a>
+    </div>
   </div>
 </section>
 
@@ -1174,9 +1202,15 @@ footer {
     <p class="eyebrow">Questions?</p>
     <h2 class="section-title">Get in touch</h2>
     <p class="section-text">We're happy to help with any questions about the house, the area, or availability.</p>
-    <a href="mailto:cerbere@waagmeester.net" class="contact-email">✉ cerbere@waagmeester.net</a>
+    <div class="contact-links">
+      <a href="mailto:cerbere@waagmeester.net" class="contact-email">✉ cerbere@waagmeester.net</a>
+      <a href="https://wa.me/message/QNJ27UOBTD6ZH1" class="contact-email" target="_blank" rel="noopener">💬 WhatsApp</a>
+      <a href="https://www.instagram.com/frontdemercerbere/" class="contact-email" target="_blank" rel="noopener">📷 Instagram</a>
+    </div>
   </div>
 </section>
+
+<a href="https://wa.me/message/QNJ27UOBTD6ZH1" class="wa-float" target="_blank" rel="noopener">💬 WhatsApp</a>
 
 <footer>
   <div class="footer-brand">Front de Mer</div>
